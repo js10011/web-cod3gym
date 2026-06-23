@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo de Direção Flex</title>
+    <style>
+        .container {
+            display: flex;
+            margin-bottom: 20px;
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        .box {
+            width: 50px;
+            height: 50px;
+            background-color: lightblue;
+            margin: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #row {
+            flex-direction: row;
+            background-color: pink;
+        }
+
+        #row-reverse {
+            flex-direction: row-reverse;
+            background-color: lightgreen;
+        }
+
+        #column {
+            flex-direction: column;
+            background-color: lightyellow;
+        }
+
+        #column-reverse {
+            flex-direction: column-reverse;
+            background-color: lightcoral;
+        }
+    </style>
+</head>
+<body>
+    <div id="row" class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+    </div>
+    <div id="row-reverse" class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+    </div>
+    <div id="column" class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+    </div>
+    <div id="column-reverse" class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+    </div>
+</body>
+</html>

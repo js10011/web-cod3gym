@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Debouncing Input</title>
+    <style>
+        #results {
+            margin-top: 10px;
+            border: 1px solid #ccc;
+            padding: 10px;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" id="search-input" placeholder="Search...">
+    <div id="results"></div>
+    <script>
+        const input = document.getElementById('search-input');
+        const resultsDiv = document.getElementById('results');
+        
+        function debounce(func, delay) {
+            let timeout;
+            return function(...args) {
+                clearTimeout(timeout);
+                timeout = setTimeout(() => func.apply(this, args), delay);
+            };
+        }
+        
+        function search(query) {
+            // Simular resultados de pesquisa
+            const results = ['Resultado 1', 'Resultado 2', 'Resultado 3'];
+            resultsDiv.innerHTML = results.filter(item => item.toLowerCase().includes(query.toLowerCase())).join('<br>');
+        }
+        
+        const debouncedSearch = debounce((event) => search(event.target.value), 300);
+        
+        input.addEventListener('input', debouncedSearch);
+    </script>
+</body>
+</html>

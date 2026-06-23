@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Eventos de Carregamento</title>
+</head>
+<body>
+</body>
+<script>
+    window.addEventListener('load', function(event) {
+        console.log(`Evento load ocorreu. Tempo: ${event.timeStamp}`);
+    });
+
+    document.addEventListener('DOMContentLoaded', function(event) {
+        console.log(`Evento DOMContentLoaded ocorreu. Tempo: ${event.timeStamp}`);
+    });
+</script>
+</html>

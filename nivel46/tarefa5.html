@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo de Geolocation</title>
+</head>
+<body>
+    <script>
+        if ('geolocation' in navigator) {
+            navigator.geolocation.getCurrentPosition(
+                function(position) {
+                    console.log("Latitude: " + position.coords.latitude);
+                    console.log("Longitude: " + position.coords.longitude);
+                },
+                function(error) {
+                    console.log("Usuário recusou o pedido de acesso à localização.");
+                }
+            );
+        } else {
+            console.log("Geolocation API não é suportada neste navegador.");
+        }
+    </script>
+</body>
+</html>

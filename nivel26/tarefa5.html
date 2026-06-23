@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo Mobile First</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            padding: 10px;
+        }
+
+        header, main, footer {
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            body {
+                padding: 20px;
+            }
+
+            header {
+                text-align: left;
+                padding: 30px;
+            }
+
+            main, footer {
+                padding: 30px;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            body {
+                padding: 30px;
+            }
+
+            header {
+                text-align: right;
+                padding: 40px;
+            }
+
+            main, footer {
+                padding: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Header</h1>
+    </header>
+    <main>
+        <p>O conteúdo principal vai aqui.</p>
+    </main>
+    <footer>
+        <p>Rodapé</p>
+    </footer>
+</body>
+</html>

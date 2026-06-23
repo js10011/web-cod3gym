@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabela Responsiva</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: left;
+        }
+
+        @media screen and (max-width: 600px) {
+            .less-important {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>Coluna Importante</th>
+                <th class="less-important">Coluna Menos Importante 1</th>
+                <th>Coluna Importante 2</th>
+                <th class="less-important">Coluna Menos Importante 2</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Dados Importantes 1</td>
+                <td class="less-important">Dados Menos Importantes 1</td>
+                <td>Dados Importantes 2</td>
+                <td class="less-important">Dados Menos Importantes 2</td>
+            </tr>
+            <tr>
+                <td>Dados Importantes 3</td>
+                <td class="less-important">Dados Menos Importantes 3</td>
+                <td>Dados Importantes 4</td>
+                <td class="less-important">Dados Menos Importantes 4</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

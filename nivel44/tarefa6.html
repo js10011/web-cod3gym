@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Global Error Handling</title>
+</head>
+<body>
+    <script>
+        // Configuração do manipulador global de erros para window.onerror
+        window.onerror = function(message, source, lineno, colno, error) {
+            console.error(`Erro: ${message} em ${source}:${lineno}:${colno}`, error);
+        };
+
+        // Configuração do manipulador global de erros para window.onunhandledrejection
+        window.onunhandledrejection = function(event) {
+            console.error('Rejeição não tratada em promessa:', event.reason);
+        };
+
+        // Função assíncrona que gera um erro após 1 segundo
+        async function generateError() {
+            await new Promise((resolve) => setTimeout(resolve, 1000));
+            throw new Error('Erro a partir da função assíncrona');
+        }
+
+        // Criação de uma promessa rejeitada
+        const rejectedPromise = Promise.reject(new Error('Erro a partir da promessa'));
+
+        // Chamada da função assíncrona para gerar um erro
+        generateError();
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Orientação da tela</title>
+    <style>
+        .sidebar {
+            display: none;
+        }
+        .content {
+            width: 100%;
+        }
+        @media screen and (orientation: landscape) {
+            .sidebar {
+                display: block;
+            }
+            .content {
+                width: 70%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">Barra lateral</div>
+    <div class="content">Conteúdo principal</div>
+</body>
+</html>

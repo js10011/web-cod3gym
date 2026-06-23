@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Salvando Configurações</title>
+    <style>
+        body.light {
+            background-color: white;
+            color: black;
+        }
+        body.dark {
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <form id="settingsForm">
+        <label for="username">Nome de usuário:</label>
+        <input type="text" id="username" name="username">
+        <div>
+            <label for="theme">Tema:</label>
+            <select id="theme" name="theme">
+                <option value="light">Claro</option>
+                <option value="dark">Escuro</option>
+            </select>
+        </div>
+        <button type="button" id="saveButton">Salvar</button>
+    </form>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const usernameInput = document.getElementById('username');
+            const themeSelect = document.getElementById('theme');
+            const saveButton = document.getElementById('saveButton');
+            
+            // Carregar configurações do localStorage
+            const savedUsername = localStorage.getItem('username');
+            const savedTheme = localStorage.getItem('theme');
+            
+            if (savedUsername) {
+                usernameInput.value = savedUsername;
+            }
+            
+            if (savedTheme) {
+                themeSelect.value = savedTheme;
+                document.body.className = savedTheme;
+            }
+            
+            // Salvar configurações no localStorage
+            saveButton.addEventListener('click', () => {
+                const username = usernameInput.value;
+                const theme = themeSelect.value;
+                
+                localStorage.setItem('username', username);
+                localStorage.setItem('theme', theme);
+                document.body.className = theme;
+            });
+        });
+    </script>
+</body>
+</html>

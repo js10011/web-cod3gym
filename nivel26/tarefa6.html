@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Página Web Responsiva</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header, main, footer {
+            padding: 20px;
+            text-align: center;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        main {
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            padding: 10px 20px;
+            background-color: #333;
+            border-radius: 5px;
+        }
+
+        @media (max-width: 1024px) {
+            header, main, footer {
+                padding: 15px;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav a {
+                padding: 8px 16px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            header, main, footer {
+                padding: 10px;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 5px;
+            }
+
+            nav a {
+                padding: 6px 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Meu Site</h1>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Sobre</a>
+            <a href="#">Serviços</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Bem-vindo ao Meu Site</h2>
+        <p>Esta é uma página de exemplo para demonstrar design responsivo usando a abordagem Desktop-first.</p>
+    </main>
+    <footer>
+        <p>&copy; 2023 Meu Site</p>
+    </footer>
+</body>
+</html>

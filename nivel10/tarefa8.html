@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Janelas de Diálogo</title>
+</head>
+<body>
+    <dialog open>
+        <p>Primeira janela de diálogo</p>
+        <button id="openSecondDialog">Abrir segunda janela de diálogo</button>
+    </dialog>
+    <dialog id="secondDialog">
+        <p>Segunda janela de diálogo</p>
+    </dialog>
+    <script>
+        document.getElementById('openSecondDialog').addEventListener('click', function() {
+            document.getElementById('secondDialog').show();
+        });
+    </script>
+</body>
+</html>

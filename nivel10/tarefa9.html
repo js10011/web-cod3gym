@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo de Lista com Template</title>
+</head>
+<body>
+    <button id="add-item-button">Adicionar Item</button>
+    <ul id="list-container"></ul>
+
+    <template id="list-item-template">
+        <li>Item da Lista</li>
+    </template>
+
+    <script>
+        document.getElementById('add-item-button').addEventListener('click', function() {
+            const template = document.getElementById('list-item-template');
+            const clone = template.content.cloneNode(true);
+            document.getElementById('list-container').appendChild(clone);
+        });
+    </script>
+</body>
+</html>

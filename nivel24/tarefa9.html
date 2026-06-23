@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Animações Complexas</title>
+    <style>
+        .animated-element {
+            width: 100px;
+            height: 100px;
+            background-color: #3498db;
+            animation: animate 4s infinite alternate;
+        }
+
+        @keyframes animate {
+            to {
+                transform: scale(1.5) rotate(45deg) translateX(100px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="animated-element"></div>
+</body>
+</html>

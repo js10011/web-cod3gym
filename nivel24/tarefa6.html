@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Animation Task</title>
+    <style>
+        .animated-box {
+            width: 120px;
+            height: 120px;
+            background-color: #9b59b6;
+            animation: scaleUp 2s ease-in-out 1s infinite alternate-reverse;
+        }
+
+        @keyframes scaleUp {
+            to {
+                transform: scale(1.5);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="animated-box"></div>
+</body>
+</html>

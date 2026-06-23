@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Mouse Coordinates</title>
+    <style>
+        #mouseArea {
+            width: 300px;
+            height: 300px;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div id="mouseArea"></div>
+    <script>
+        // Obtém o elemento div com o identificador mouseArea
+        const mouseArea = document.getElementById('mouseArea');
+
+        // Adiciona um handler para o evento mousemove ao elemento mouseArea
+        mouseArea.addEventListener('mousemove', (event) => {
+            // Exibe no console as coordenadas atuais do cursor clientX e clientY
+            console.log(`clientX: ${event.clientX}, clientY: ${event.clientY}`);
+        });
+    </script>
+</body>
+</html>

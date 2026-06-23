@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Novo item de lista</title>
+</head>
+<body>
+    <ul id="myList">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var ul = document.getElementById('myList');
+            ul.innerHTML += '<li>New Item</li>';
+        });
+    </script>
+</body>
+</html>

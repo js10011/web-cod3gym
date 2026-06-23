@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Primeira linha no div</title>
+    <style>
+        div p:first-child::first-line {
+            font-weight: bold;
+            color: #2ecc71;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <p>Esta é a primeira linha do primeiro parágrafo. Em seguida, vem o texto do parágrafo.</p>
+        <p>Este é o segundo parágrafo dentro do mesmo div.</p>
+    </div>
+    <div>
+        <p>Esta é a nova primeira linha do primeiro parágrafo do segundo div. Em seguida, vem o texto do parágrafo.</p>
+        <p>Este é o segundo parágrafo dentro do segundo div.</p>
+    </div>
+</body>
+</html>

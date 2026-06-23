@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Contêineres Inline-Flex</title>
+    <style>
+        .container {
+            display: inline-flex;
+        }
+        .container .element {
+            padding: 10px;
+            margin: 5px;
+        }
+        .container1 .element:nth-child(1) {
+            background-color: lightblue;
+        }
+        .container1 .element:nth-child(2) {
+            background-color: lightcoral;
+        }
+        .container1 .element:nth-child(3) {
+            background-color: lightgreen;
+        }
+        .container2 .element:nth-child(1) {
+            background-color: lightyellow;
+        }
+        .container2 .element:nth-child(2) {
+            background-color: lightpink;
+        }
+        .container2 .element:nth-child(3) {
+            background-color: lightgray;
+        }
+    </style>
+</head>
+<body>
+    <div class="container container1">
+        <div class="element">Elemento 1</div>
+        <div class="element">Elemento 2</div>
+        <div class="element">Elemento 3</div>
+    </div>
+    <div class="container container2">
+        <div class="element">Elemento 1</div>
+        <div class="element">Elemento 2</div>
+        <div class="element">Elemento 3</div>
+    </div>
+</body>
+</html>

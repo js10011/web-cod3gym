@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cartões de Produto</title>
+</head>
+<body>
+    <div id="product-list"></div>
+
+    <template id="product-template">
+        <div class="product-card">
+            <img class="product-image" src="" alt="Imagem do Produto">
+            <h2 class="product-title"></h2>
+            <p class="product-price"></p>
+        </div>
+    </template>
+
+    <script>
+        const products = [
+            {
+                title: "Produto 1",
+                price: "R$10",
+                image: "https://via.placeholder.com/150"
+            },
+            {
+                title: "Produto 2",
+                price: "R$20",
+                image: "https://via.placeholder.com/150"
+            },
+            {
+                title: "Produto 3",
+                price: "R$30",
+                image: "https://via.placeholder.com/150"
+            }
+        ];
+
+        const template = document.getElementById('product-template').content;
+        const productList = document.getElementById('product-list');
+
+        products.forEach(product => {
+            const clone = document.importNode(template, true);
+            clone.querySelector('.product-image').src = product.image;
+            clone.querySelector('.product-title').textContent = product.title;
+            clone.querySelector('.product-price').textContent = product.price;
+            productList.appendChild(clone);
+        });
+    </script>
+</body>
+</html>

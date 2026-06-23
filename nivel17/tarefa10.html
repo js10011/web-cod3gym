@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo de Flex-shrink</title>
+    <style>
+        .flex-container {
+            display: flex;
+        }
+        .item-1 {
+            flex-shrink: 0;  /* Elemento 1 não diminui */
+            background-color: lightcoral;
+            width: 200px;
+        }
+        .item-2, .item-3 {
+            flex-shrink: 1;  /* Elementos 2 e 3 diminuem conforme necessário */
+            background-color: lightblue;
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="item-1">Elemento 1</div>
+        <div class="item-2">Elemento 2</div>
+        <div class="item-3">Elemento 3</div>
+    </div>
+</body>
+</html>

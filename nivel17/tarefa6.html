@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo Flexbox</title>
+    <style>
+        .flex-container {
+            display: flex;
+            margin: 20px 0;
+            border: 1px solid #000;
+            padding: 10px;
+        }
+
+        .flex-end {
+            justify-content: flex-end;
+        }
+
+        .center {
+            justify-content: center;
+        }
+
+        .flex-item {
+            width: 50px;
+            height: 50px;
+            background-color: cornflowerblue;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="flex-container flex-end">
+        <div class="flex-item"></div>
+        <div class="flex-item"></div>
+        <div class="flex-item"></div>
+    </div>
+    <div class="flex-container center">
+        <div class="flex-item"></div>
+        <div class="flex-item"></div>
+        <div class="flex-item"></div>
+    </div>
+</body>
+</html>

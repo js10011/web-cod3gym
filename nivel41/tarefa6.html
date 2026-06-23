@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo de Inserção de Elemento</title>
+</head>
+<body>
+    <h1>Título da página</h1>
+
+    <script>
+        // Criamos um novo elemento <div>
+        const newDiv = document.createElement('div');
+
+        // Atribuímos o texto ao novo elemento <div>
+        newDiv.textContent = 'Este é um novo elemento';
+
+        // Obtemos o elemento existente <h1>
+        const h1Elem = document.querySelector('h1');
+
+        // Inserimos o novo elemento <div> antes do elemento <h1>
+        h1Elem.parentNode.insertBefore(newDiv, h1Elem);
+    </script>
+</body>
+</html>

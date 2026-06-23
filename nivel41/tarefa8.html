@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Alteração do estilo do parágrafo</title>
+</head>
+<body>
+    <p id="myParagraph">Este é o parágrafo que será alterado pelo script.</p>
+    <script>
+        // Encontrando o elemento <p> pelo seu id
+        const paragraph = document.getElementById('myParagraph');
+        
+        // Exibindo os estilos atuais do elemento antes das alterações
+        console.log('Estilos antes das alterações:', window.getComputedStyle(paragraph).cssText);
+        
+        // Alteração da cor de fundo
+        paragraph.style.backgroundColor = 'yellow';
+        
+        // Alteração da cor do texto
+        paragraph.style.color = 'blue';
+        
+        // Alteração do tamanho da fonte
+        paragraph.style.fontSize = '20px';
+        
+        // Exibindo os estilos atuais do elemento após as alterações
+        console.log('Estilos após as alterações:', window.getComputedStyle(paragraph).cssText);
+    </script>
+</body>
+</html>

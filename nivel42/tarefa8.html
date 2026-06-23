@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Scroll Throttling</title>
+    <style>
+        #scroll-container {
+            width: 300px;
+            height: 200px;
+            border: 1px solid #ccc;
+            overflow-y: scroll;
+        }
+        #content {
+            height: 1000px;
+        }
+        #status {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div id="scroll-container">
+        <div id="content"></div>
+    </div>
+    <div id="status">Scroll Position: 0</div>
+
+    <script>
+        function throttle(fn, limit) {
+            let lastCall = 0;
+            return function(...args) {
+                const now = (new Date()).getTime();
+                if (now - lastCall >= limit) {
+                    lastCall = now;
+                    return fn(...args);
+                }
+            }
+        }
+
+        const scrollContainer = document.getElementById('scroll-container');
+        const statusElement = document.getElementById('status');
+
+        function updateScrollStatus() {
+            statusElement.textContent = `Scroll Position: ${scrollContainer.scrollTop}`;
+        }
+
+        const throttledUpdate = throttle(updateScrollStatus, 200);
+
+        scrollContainer.addEventListener('scroll', throttledUpdate);
+    </script>
+</body>
+</html>

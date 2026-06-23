@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Battery Status</title>
+</head>
+<body>
+    <script>
+        navigator.getBattery().then(function(bateria) {
+            // Função para exibir o estado da bateria
+            function atualizarStatusBateria() {
+                console.log(`Nível de carga da bateria: ${bateria.level * 100}%`);
+                console.log(`Estado de carregamento: ${bateria.charging ? "Carregando" : "Não está carregando"}`);
+            }
+
+            // Exibir o estado inicial da bateria
+            atualizarStatusBateria();
+
+            // Manipulador de mudança no nível de carga
+            bateria.addEventListener('levelchange', function() {
+                console.log('O nível de carga da bateria mudou.');
+                atualizarStatusBateria();
+            });
+
+            // Manipulador de mudança no estado de carregamento
+            bateria.addEventListener('chargingchange', function() {
+                console.log('O estado de carregamento da bateria mudou.');
+                atualizarStatusBateria();
+            });
+        });
+    </script>
+</body>
+</html>

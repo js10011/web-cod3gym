@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Especificidade de seletores</title>
+    <style>
+        p {
+            color: blue;
+        }
+
+        .highlight {
+            font-size: 20px;
+        }
+
+        #uniqueParagraph {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <p id="uniqueParagraph" class="highlight">Este é um parágrafo com diferentes níveis de especificidade de estilos.</p>
+</body>
+</html>

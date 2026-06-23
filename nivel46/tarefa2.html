@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Remoção de cookie</title>
+    <style>
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+<button id="deleteCookieButton">Remover cookie</button>
+<script>
+    // Definição do cookie chamado "sessionId", com valor arbitrário e validade de 7 dias
+    function setCookie(name, value, days) {
+        const date = new Date();
+        date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+        const expires = "expires=" + date.toUTCString();
+        document.cookie = name + "=" + value + ";" + expires + ";path=/";
+    }
+
+    setCookie("sessionId", "123456789", 7);
+
+    // Função para remover o cookie através da definição de uma data de expiração passada
+    function deleteCookie(name) {
+        document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+    }
+
+    // Vinculação do manipulador de eventos ao botão para remover o cookie ao clicar
+    document.getElementById("deleteCookieButton").addEventListener("click", function() {
+        deleteCookie("sessionId");
+        alert("Cookie 'sessionId' removido");
+    });
+</script>
+</body>
+</html>

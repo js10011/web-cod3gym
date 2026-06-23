@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Troca de classes</title>
+    <style>
+        .highlight {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+<p id="myParagraph">Clique em mim para alternar a classe highlight!</p>
+<script>
+    const paragraph = document.getElementById('myParagraph');
+
+    paragraph.addEventListener('click', function () {
+        console.log('Antes da troca:', paragraph.classList.contains('highlight'));
+        paragraph.classList.toggle('highlight');
+        console.log('Após a troca:', paragraph.classList.contains('highlight'));
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Variables Example</title>
+    <style>
+        :root {
+            --main-bg-color: #f0f0f0;
+            --main-text-color: #333333;
+            --button-color: #007bff;
+        }
+
+        body {
+            background-color: var(--main-bg-color);
+        }
+
+        p {
+            color: var(--main-text-color);
+        }
+
+        button {
+            background-color: var(--button-color);
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <p>Este é um parágrafo.</p>
+    <button>Clique aqui</button>
+</body>
+</html>

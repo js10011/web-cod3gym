@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo de Text Overflow</title>
+    <style>
+        .container {
+            width: 200px;
+            white-space: nowrap;
+            overflow: hidden;
+            border: 1px solid black;
+            background-color: white;
+            margin-bottom: 10px;
+        }
+        .clip {
+            text-overflow: clip;
+        }
+        .ellipsis {
+            text-overflow: ellipsis;
+        }
+    </style>
+</head>
+<body>
+    <div class="container clip">
+        This is a very long text that will be clipped at the end of the container. It keeps going on and on.
+    </div>
+    <div class="container ellipsis">
+        This is a very long text that will be truncated with an ellipsis at the end of the container. It keeps going on and on.
+    </div>
+</body>
+</html>

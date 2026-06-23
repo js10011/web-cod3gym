@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Controle de visibilidade de conteúdo</title>
+    <style>
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+<button id="toggleButton" aria-expanded="false" aria-controls="toggleContent">
+    Mostrar conteúdo
+</button>
+<div id="toggleContent" class="hidden">
+    Este é o texto oculto que pode ser mostrado ou escondido.
+</div>
+
+<script>
+    document.getElementById('toggleButton').addEventListener('click', function () {
+        var toggleContent = document.getElementById('toggleContent');
+        var isExpanded = this.getAttribute('aria-expanded') === 'true';
+
+        // Alternar o atributo aria-expanded
+        this.setAttribute('aria-expanded', !isExpanded);
+
+        // Alternar a visibilidade do conteúdo
+        if (isExpanded) {
+            toggleContent.classList.add('hidden');
+        } else {
+            toggleContent.classList.remove('hidden');
+        }
+    });
+</script>
+</body>
+</html>

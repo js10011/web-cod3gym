@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Ordem das transformações</title>
+    <style>
+        .element1, .element2 {
+            width: 100px;
+            height: 100px;
+        }
+
+        .element1 {
+            background-color: red;
+            transform: rotate(45deg) translate(50px, 50px);
+        }
+
+        .element2 {
+            background-color: blue;
+            transform: translate(50px, 50px) rotate(45deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="element1"></div>
+    <div class="element2"></div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Barra Lateral</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+        }
+        .fixed-sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 200px;
+            height: 100%;
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .fixed-sidebar ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .fixed-sidebar ul li {
+            margin: 15px 0;
+        }
+        .fixed-sidebar ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        .main-content {
+            margin-left: 200px;
+            padding: 20px;
+            overflow-y: auto;
+            height: 100vh;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <div class="fixed-sidebar">
+        <ul>
+            <li><a href="#">Link 1</a></li>
+            <li><a href="#">Link 2</a></li>
+            <li><a href="#">Link 3</a></li>
+            <li><a href="#">Link 4</a></li>
+        </ul>
+    </div>
+    <div class="main-content">
+        <h1>Conteúdo Principal</h1>
+        <p>Aqui está o conteúdo principal da página...</p>
+        <!-- Conteúdo suficiente para demonstrar a rolagem -->
+        <p>Conteúdo adicional...</p>
+        <p>Conteúdo adicional...</p>
+        <p>Conteúdo adicional...</p>
+        <p>Conteúdo adicional...</p>
+        <p>Conteúdo adicional...</p>
+        <p>Conteúdo adicional...</p>
+        <p>Conteúdo adicional...</p>
+        <p>Conteúdo adicional...</p>
+        <p>Conteúdo adicional...</p>
+        <p>Conteúdo adicional...</p>
+        <p>Conteúdo adicional...</p>
+        <p>Conteúdo adicional...</p>
+    </div>
+</body>
+</html>

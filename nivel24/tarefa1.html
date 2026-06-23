@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Movimento e cor</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: #e74c3c;
+            position: relative;
+            animation: moveColor 5s infinite;
+        }
+
+        @keyframes moveColor {
+            0% {
+                top: 0;
+                left: 0;
+                background-color: #e74c3c;
+            }
+            50% {
+                top: 100px;
+                left: 100px;
+                background-color: #f1c40f;
+            }
+            100% {
+                top: 0;
+                left: 0;
+                background-color: #3498db;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>

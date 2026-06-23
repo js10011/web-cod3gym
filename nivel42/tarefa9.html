@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Canvas Rectangle and Circle</title>
+</head>
+<body>
+    <canvas id="myCanvas" width="500" height="200"></canvas>
+    <script>
+        const canvas = document.getElementById('myCanvas');
+        const ctx = canvas.getContext('2d');
+        
+        // Desenho do retângulo azul
+        ctx.fillStyle = 'blue';
+        ctx.fillRect(10, 10, 150, 100);
+
+        // Desenho do círculo verde
+        ctx.beginPath();
+        ctx.arc(300, 75, 50, 0, Math.PI * 2, false);
+        ctx.fillStyle = 'green';
+        ctx.fill();
+    </script>
+</body>
+</html>

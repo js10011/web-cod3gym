@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Layout Flexível</title>
+    <style>
+        .container {
+            width: 100%;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .box {
+            float: left;
+            width: calc((100% - 40px) / 3);
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">Elemento 1</div>
+        <div class="box">Elemento 2</div>
+        <div class="box">Elemento 3</div>
+    </div>
+</body>
+</html>

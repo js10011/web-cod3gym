@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Site de uma página</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            z-index: 1000;
+        }
+        footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            z-index: 1000;
+        }
+        main {
+            padding-top: 60px; /* altura do cabeçalho */
+            padding-bottom: 40px; /* altura do rodapé */
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+        .content {
+            padding: 20px;
+            height: 2000px; /* Tornar o conteúdo alto o suficiente para permitir rolagem */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        Cabeçalho
+    </header>
+    <main>
+        <div class="content">
+            Conteúdo principal da página. Texto rolável...
+        </div>
+    </main>
+    <footer>
+        Rodapé
+    </footer>
+</body>
+</html>

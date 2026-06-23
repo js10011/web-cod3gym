@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo de Cabeçalho Fixo</title>
+    <style>
+        body {
+            margin: 0;
+        }
+        
+        .fixed-header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            height: 60px;
+            background-color: #f8f9fa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+        }
+        
+        .content {
+            margin-top: 60px;
+            height: 2000px;
+            background-color: #e9ecef;
+        }
+    </style>
+</head>
+<body>
+    <div class="fixed-header">
+        Fixed Header
+    </div>
+    <div class="content">
+        <!-- Conteúdo rolável -->
+    </div>
+</body>
+</html>

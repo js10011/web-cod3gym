@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo de Grid Aninhado</title>
+    <style>
+        /* Container grid principal */
+        .main-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            border: 2px solid black;
+            padding: 10px;
+        }
+
+        .main-item {
+            border: 1px solid blue;
+            padding: 20px;
+        }
+
+        /* Container grid aninhado */
+        .nested-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5px;
+            border: 2px solid red;
+            padding: 10px;
+        }
+
+        .nested-item {
+            border: 1px solid green;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-grid">
+        <div class="main-item">Item 1</div>
+        <div class="main-item">
+            <div class="nested-grid">
+                <div class="nested-item">Item Aninhado 1</div>
+                <div class="nested-item">Item Aninhado 2</div>
+            </div>
+        </div>
+        <div class="main-item">Item 3</div>
+    </div>
+</body>
+</html>

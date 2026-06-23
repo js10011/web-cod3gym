@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Variables Example</title>
+    <style>
+        :root {
+            --padding: 20px;
+            --margin: 15px;
+        }
+
+        .container {
+            padding: var(--padding);
+            margin: var(--margin);
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        Content goes here...
+    </div>
+</body>
+</html>

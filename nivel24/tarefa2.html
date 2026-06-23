@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Pulsação</title>
+    <style>
+        .pulsate {
+            width: 200px;
+            height: 200px;
+            background-color: #9b59b6;
+            animation: pulsate 3s infinite;
+        }
+
+        @keyframes pulsate {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.2);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="pulsate"></div>
+</body>
+</html>

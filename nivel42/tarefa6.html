@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo de Atualização de Texto</title>
+</head>
+<body>
+    <div id="textContainer">Texto original</div>
+    <button id="updateButton">Atualizar</button>
+
+<script>
+    // Criando o evento customizado
+    const updateTextEvent = new CustomEvent('updateText', {
+        detail: 'Updated text'
+    });
+
+    // Adicionando o listener de evento no div
+    document.getElementById('textContainer').addEventListener('updateText', function(event) {
+        this.textContent = event.detail;
+    });
+
+    // Adicionando o evento ao botão
+    document.getElementById('updateButton').addEventListener('click', function() {
+        document.getElementById('textContainer').dispatchEvent(updateTextEvent);
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Estilos Dinâmicos com calc()</title>
+    <style>
+        :root {
+            --base-font-size: 16px;
+            --scale-factor: 1.2;
+        }
+
+        .dynamic-styles {
+            font-size: calc(var(--base-font-size) * var(--scale-factor));
+            padding: calc(var(--base-font-size) * 0.5) calc(var(--base-font-size) * var(--scale-factor));
+            margin: calc(var(--base-font-size) * 0.25) calc(var(--base-font-size) * var(--scale-factor));
+        }
+    </style>
+</head>
+<body>
+    <div class="dynamic-styles">
+        Este é um elemento com estilo dinâmico.
+    </div>
+</body>
+</html>

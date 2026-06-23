@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Galeria Adaptativa</title>
+    <style>
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .gallery img {
+            width: 33.33%;
+        }
+
+        @media (max-width: 768px) {
+            .gallery img {
+                width: 50%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery">
+        <img src="image1.jpg" alt="Imagem 1">
+        <img src="image2.jpg" alt="Imagem 2">
+        <img src="image3.jpg" alt="Imagem 3">
+        <img src="image4.jpg" alt="Imagem 4">
+        <img src="image5.jpg" alt="Imagem 5">
+        <img src="image6.jpg" alt="Imagem 6">
+    </div>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Imagem Responsiva com srcset</title>
+</head>
+<body>
+    <img 
+        src="image-800w.jpg" 
+        srcset="
+            image-480w.jpg 480w, 
+            image-800w.jpg 800w, 
+            image-1200w.jpg 1200w" 
+        sizes="(max-width: 480px) 480px, (max-width: 800px) 800px, 1200px" 
+        alt="Imagem Responsiva">
+</body>
+</html>

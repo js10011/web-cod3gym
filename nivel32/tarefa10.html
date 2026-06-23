@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Theme Toggle</title>
+    <style>
+        :root {
+            --hue: 0;
+        }
+
+        .theme-toggle {
+            width: 100px;
+            height: 100px;
+            background-color: hsl(var(--hue), 100%, 50%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="theme-toggle">Clique em Mim</div>
+
+    <script>
+        document.querySelector('.theme-toggle').addEventListener('click', function() {
+            let currentHue = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hue'));
+            let newHue = (currentHue + 60) % 360;
+            document.documentElement.style.setProperty('--hue', newHue);
+        });
+    </script>
+</body>
+</html>

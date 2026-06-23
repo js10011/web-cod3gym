@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Flex Wrap</title>
+    <style>
+        .flex-container {
+            display: flex;
+            width: 300px;
+            margin-bottom: 20px;
+        }
+        
+        .flex-container div {
+            width: 100px;
+            height: 100px;
+            line-height: 100px;
+            text-align: center;
+            color: white;
+        }
+
+        .nowrap {
+            background-color: coral;
+            flex-wrap: nowrap;
+        }
+
+        .wrap {
+            background-color: lightseagreen;
+            flex-wrap: wrap;
+        }
+
+        .wrap-reverse {
+            background-color: mediumslateblue;
+            flex-wrap: wrap-reverse;
+        }
+
+        .child {
+            background-color: brown;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="flex-container nowrap">
+        <div class="child">1</div>
+        <div class="child">2</div>
+        <div class="child">3</div>
+        <div class="child">4</div>
+        <div class="child">5</div>
+    </div>
+    
+    <div class="flex-container wrap">
+        <div class="child">1</div>
+        <div class="child">2</div>
+        <div class="child">3</div>
+        <div class="child">4</div>
+        <div class="child">5</div>
+    </div>
+    
+    <div class="flex-container wrap-reverse">
+        <div class="child">1</div>
+        <div class="child">2</div>
+        <div class="child">3</div>
+        <div class="child">4</div>
+        <div class="child">5</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Texto com pseudo-elementos</title>
+    <style>
+        .example::before {
+            content: "Início: ";
+            color: blue;
+        }
+        .example::after {
+            content: " :Fim";
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <p class="example">Texto dentro do elemento</p>
+</body>
+</html>

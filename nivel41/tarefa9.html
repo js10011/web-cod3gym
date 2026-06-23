@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Button Event Handlers</title>
+</head>
+<body>
+    <button id="myButton">Click Me</button>
+    <script>
+        const button = document.getElementById('myButton');
+
+        button.addEventListener('click', () => {
+            console.log('Primeiro manipulador');
+        });
+
+        button.addEventListener('click', () => {
+            console.log('Segundo manipulador');
+        });
+    </script>
+</body>
+</html>

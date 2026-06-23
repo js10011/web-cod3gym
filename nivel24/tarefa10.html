@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Iniciar Animação</title>
+    <style>
+        #animate-box {
+            width: 100px;
+            height: 100px;
+            background-color: #2ecc71;
+            position: relative;
+            transition: transform 3s;
+        }
+
+        .animate {
+            transform: translateX(200px) rotate(360deg);
+        }
+    </style>
+</head>
+<body>
+    <div id="animate-box"></div>
+    <button id="start-btn">Start Animation</button>
+
+    <script>
+        document.getElementById('start-btn').addEventListener('click', function() {
+            document.getElementById('animate-box').classList.toggle('animate');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>SlideRight Animation</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: #9b59b6;
+            animation-name: slideRight;
+            animation-duration: 1.5s;
+            animation-delay: 2s;
+            animation-fill-mode: forwards;
+        }
+
+        @keyframes slideRight {
+            from {
+                transform: translateX(0);
+            }
+            to {
+                transform: translateX(100px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>

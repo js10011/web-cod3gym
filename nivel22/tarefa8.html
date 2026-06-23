@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Layout de duas colunas</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            margin-top: 60px;  /* altura da barra fixa */
+        }
+        .main-content {
+            flex: 3;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        .sidebar {
+            flex: 1;
+            padding: 20px;
+            background-color: #ddd;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        Barra de Navegação
+    </div>
+    <div class="container">
+        <div class="main-content">
+            Conteúdo Principal
+        </div>
+        <div class="sidebar">
+            Barra Lateral
+        </div>
+    </div>
+</body>
+</html>

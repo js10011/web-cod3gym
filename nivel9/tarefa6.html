@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Dicas</title>
+</head>
+<body>
+    <form>
+        <label for="username">Nome de usuário:</label>
+        <input type="text" id="username" name="username">
+        <div id="message"></div>
+    </form>
+    <script>
+        const input = document.getElementById('username');
+        const message = document.getElementById('message');
+
+        input.addEventListener('focus', () => {
+            message.textContent = 'Digite seu nome de usuário';
+        });
+
+        input.addEventListener('blur', () => {
+            if (input.value.trim() === '') {
+                message.textContent = 'O nome de usuário não pode estar vazio';
+            } else {
+                message.textContent = '';
+            }
+        });
+    </script>
+</body>
+</html>
